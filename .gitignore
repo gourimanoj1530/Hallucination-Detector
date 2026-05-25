@@ -1,0 +1,64 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment variables - NEVER commit this
+.env
+*.env
+
+# Uploaded files
+backend/uploaded_files/
+
+# Test scripts we created during debugging
+backend/testrag.py
+backend/testmain.py
+backend/testimport.py
+backend/test_import2.py
+backend/test_import3.py
+backend/fixrag.py
+backend/write_evaluate.py
+backend/.env
+
+
+
+# Python write scripts in root
+write_app.py
+write_guardrails_app.py
+write_final_app.py
+write_full_app.py
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker volumes (local data)
+pgdata/
+
+notes.txt
